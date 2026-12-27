@@ -555,6 +555,8 @@ There are three subtasks:
 + [**Visual Distant Supervision for Scene Graph Generation**](https://openaccess.thecvf.com/content/ICCV2021/papers/Yao_Visual_Distant_Supervision_for_Scene_Graph_Generation_ICCV_2021_paper.pdf) [![Paper](https://img.shields.io/badge/ICCV21-2f4f4f)]() [![Star](https://img.shields.io/github/stars/thunlp/VisualDS.svg?style=social&label=Star)](https://github.com/thunlp/VisualDS)
 
 
++ [**After All, Only The Last Neuron Matters: Comparing Multi-modal Fusion Functions for Scene Graph Generation**](https://arxiv.org/pdf/2011.04779) [![Paper](https://img.shields.io/badge/arXiv20-b22222)]() [![Star](https://img.shields.io/github/stars/Karim-53/SGG.svg?style=social&label=Star)](https://github.com/Karim-53/SGG)
+
 + [**Sketching Image Gist: Human-Mimetic Hierarchical Scene Graph Generation**](https://arxiv.org/pdf/2007.08760)
 [![Paper](https://img.shields.io/badge/ECCV20-1e90ff)]() [![Star](https://img.shields.io/github/stars/Kenneth-Wong/het-eccv20.svg?style=social&label=Star)](https://github.com/Kenneth-Wong/het-eccv20)
 
